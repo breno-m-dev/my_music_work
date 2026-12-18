@@ -5,7 +5,7 @@
 
 ---
 
-### 🍬 $\textcolor{#ff4fd8}{\textsf{What}}$ $\textcolor{#a020f0}{\textsf{makes}}$ $\textcolor{#3d5afe}{\textsf{old-school}}$ $\textcolor{#00b8d9}{\textsf{drum}}$ $\textcolor{#1de9b6}{\textsf{\&}}$ $\textcolor{#ff4fd8}{\textsf{bass}}$ $\textcolor{#a020f0}{\textsf{unsettling}}$ $\textcolor{#3d5afe}{\textsf{(and}}$ $\textcolor{#00b8d9}{\textsf{calm)?}}$ 🍬
+### 🍬 $\textcolor{#ff4fd8}{\textsf{What}}$ $\textcolor{#a020f0}{\textsf{makes}}$ $\textcolor{#3d5afe}{\textsf{old-school}}$ $\textcolor{#00b8d9}{\textsf{drum}}$ $\textcolor{#1de9b6}{\textsf{and}}$ $\textcolor{#ff4fd8}{\textsf{bass}}$ $\textcolor{#a020f0}{\textsf{unsettling}}$ $\textcolor{#3d5afe}{\textsf{(and}}$ $\textcolor{#00b8d9}{\textsf{calm)?}}$ 🍬
 
 Honest note: I'm describing the *general character* of these artists' styles. I'm **not** claiming exact keys for specific tracks — verify by ear (or with a tuner/analysis tool in a later session).
 
