@@ -1,11 +1,11 @@
-# 🅿️ $\Huge{\textsf{{\color{#ff2e93}P}{\color{#ff2e93}A}{\color{#ff2e93}R}{\color{#ff2e93}K}{\color{#ff2e93}I}{\color{#ff8a00}N}{\color{#ff8a00}G}~{\color{#ff8a00}L}{\color{#f5b700}O}{\color{#f5b700}T}{\color{#f5b700}:}~{\color{#2ecc40}t}{\color{#2ecc40}o}{\color{#2ecc40}p}{\color{#2ecc40}i}{\color{#00b8d9}c}{\color{#00b8d9}s}~{\color{#00b8d9}f}{\color{#3d5afe}o}{\color{#3d5afe}r}~{\color{#3d5afe}l}{\color{#a020f0}a}{\color{#a020f0}t}{\color{#a020f0}e}{\color{#a020f0}r}}}$ 🅿️
+# 🅿️ $\textcolor{#ff2e93}{\textsf{PARKING}}$ $\textcolor{#ff8a00}{\textsf{LOT:}}$ $\textcolor{#f5b700}{\textsf{topics}}$ $\textcolor{#2ecc40}{\textsf{for}}$ $\textcolor{#00b8d9}{\textsf{later}}$ 🅿️
 
 > These were in my first draft, written *before* you asked for them. **We have NOT studied them yet.** We'll go through them one by one, whenever you say, and then do the exercise at the end.
 > Study 01 (scales) is here: [01-music-theory-dark-calm-dnb.md](01-music-theory-dark-calm-dnb.md)
 
 ---
 
-### 🍬 $\Large{\textsf{{\color{#ff4fd8}W}{\color{#ff4fd8}h}{\color{#ff4fd8}a}{\color{#ff4fd8}t}~{\color{#ff4fd8}m}{\color{#ff4fd8}a}{\color{#ff4fd8}k}{\color{#ff4fd8}e}{\color{#ff4fd8}s}~{\color{#ff4fd8}o}{\color{#a020f0}l}{\color{#a020f0}d}{\color{#a020f0}-}{\color{#a020f0}s}{\color{#a020f0}c}{\color{#a020f0}h}{\color{#a020f0}o}{\color{#a020f0}o}{\color{#a020f0}l}~{\color{#a020f0}d}{\color{#3d5afe}r}{\color{#3d5afe}u}{\color{#3d5afe}m}~{\color{#3d5afe}\&}~{\color{#3d5afe}b}{\color{#3d5afe}a}{\color{#3d5afe}s}{\color{#3d5afe}s}~{\color{#00b8d9}u}{\color{#00b8d9}n}{\color{#00b8d9}s}{\color{#00b8d9}e}{\color{#00b8d9}t}{\color{#00b8d9}t}{\color{#00b8d9}l}{\color{#00b8d9}i}{\color{#00b8d9}n}{\color{#00b8d9}g}~{\color{#1de9b6}(}{\color{#1de9b6}a}{\color{#1de9b6}n}{\color{#1de9b6}d}~{\color{#1de9b6}c}{\color{#1de9b6}a}{\color{#1de9b6}l}{\color{#1de9b6}m}{\color{#1de9b6})}{\color{#1de9b6}?}}}$ 🍬
+### 🍬 $\textcolor{#ff4fd8}{\textsf{What}}$ $\textcolor{#a020f0}{\textsf{makes}}$ $\textcolor{#3d5afe}{\textsf{old-school}}$ $\textcolor{#00b8d9}{\textsf{drum}}$ $\textcolor{#1de9b6}{\textsf{\&}}$ $\textcolor{#ff4fd8}{\textsf{bass}}$ $\textcolor{#a020f0}{\textsf{unsettling}}$ $\textcolor{#3d5afe}{\textsf{(and}}$ $\textcolor{#00b8d9}{\textsf{calm)?}}$ 🍬
 
 Honest note: I'm describing the *general character* of these artists' styles. I'm **not** claiming exact keys for specific tracks — verify by ear (or with a tuner/analysis tool in a later session).
 
@@ -30,7 +30,7 @@ Honest note: I'm describing the *general character* of these artists' styles. I'
 
 ---
 
-### 🍬 $\Large{\textsf{{\color{#ff4fd8}O}{\color{#ff4fd8}t}{\color{#ff4fd8}h}{\color{#ff4fd8}e}{\color{#ff4fd8}r}~{\color{#ff4fd8}s}{\color{#ff4fd8}t}{\color{#ff4fd8}y}{\color{#ff4fd8}l}{\color{#ff4fd8}e}{\color{#ff4fd8}s}~{\color{#ff4fd8}t}{\color{#a020f0}h}{\color{#a020f0}a}{\color{#a020f0}t}~{\color{#a020f0}c}{\color{#a020f0}o}{\color{#a020f0}u}{\color{#a020f0}l}{\color{#a020f0}d}~{\color{#a020f0}f}{\color{#a020f0}i}{\color{#a020f0}t}~{\color{#3d5afe}(}{\color{#3d5afe}a}{\color{#3d5afe}n}{\color{#3d5afe}d}~{\color{#3d5afe}t}{\color{#3d5afe}h}{\color{#3d5afe}e}~{\color{#3d5afe}v}{\color{#3d5afe}i}{\color{#3d5afe}b}{\color{#3d5afe}e}~{\color{#00b8d9}v}{\color{#00b8d9}s}{\color{#00b8d9}.}~{\color{#00b8d9}t}{\color{#00b8d9}h}{\color{#00b8d9}e}~{\color{#00b8d9}c}{\color{#00b8d9}a}{\color{#00b8d9}l}{\color{#00b8d9}m}~{\color{#1de9b6}r}{\color{#1de9b6}e}{\color{#1de9b6}q}{\color{#1de9b6}u}{\color{#1de9b6}i}{\color{#1de9b6}r}{\color{#1de9b6}e}{\color{#1de9b6}m}{\color{#1de9b6}e}{\color{#1de9b6}n}{\color{#1de9b6}t}{\color{#1de9b6})}}}$ 🍬
+### 🍬 $\textcolor{#ff4fd8}{\textsf{Other}}$ $\textcolor{#a020f0}{\textsf{styles}}$ $\textcolor{#3d5afe}{\textsf{that}}$ $\textcolor{#00b8d9}{\textsf{could}}$ $\textcolor{#1de9b6}{\textsf{fit}}$ $\textcolor{#ff4fd8}{\textsf{(and}}$ $\textcolor{#a020f0}{\textsf{the}}$ $\textcolor{#3d5afe}{\textsf{vibe}}$ $\textcolor{#00b8d9}{\textsf{vs.}}$ $\textcolor{#1de9b6}{\textsf{the}}$ $\textcolor{#ff4fd8}{\textsf{calm}}$ $\textcolor{#a020f0}{\textsf{requirement)}}$ 🍬
 
 | Style | Fits? | Why |
 |---|---|---|
@@ -49,7 +49,7 @@ Suggested hybrid for this project: **"ambient jungle × dungeon synth, with trip
 
 ---
 
-### 🍬 $\Large{\textsf{{\color{#ff4fd8}W}{\color{#ff4fd8}h}{\color{#ff4fd8}a}{\color{#ff4fd8}t}~{\color{#ff4fd8}m}{\color{#a020f0}a}{\color{#a020f0}k}{\color{#a020f0}e}{\color{#a020f0}s}~{\color{#3d5afe}m}{\color{#3d5afe}u}{\color{#3d5afe}s}{\color{#3d5afe}i}{\color{#3d5afe}c}~{\color{#00b8d9}f}{\color{#00b8d9}e}{\color{#00b8d9}e}{\color{#00b8d9}l}~{\color{#1de9b6}D}{\color{#1de9b6}A}{\color{#1de9b6}R}{\color{#1de9b6}K}{\color{#1de9b6}?}}}$ 🍬
+### 🍬 $\textcolor{#ff4fd8}{\textsf{What}}$ $\textcolor{#a020f0}{\textsf{makes}}$ $\textcolor{#3d5afe}{\textsf{music}}$ $\textcolor{#00b8d9}{\textsf{feel}}$ $\textcolor{#1de9b6}{\textsf{DARK?}}$ 🍬
 
 1. **Minor / Phrygian / harmonic-minor** notes (the ♭3, ♭2, ♭6).
 2. **Low register**: deep bass and low drones.
@@ -60,7 +60,7 @@ Suggested hybrid for this project: **"ambient jungle × dungeon synth, with trip
 7. **Silence & sparseness.**
 8. **Avoiding the "happy resolution"** (V → I). Prefer ♭VII → i, ♭VI → i, or not resolving at all.
 
-### 🍬 $\Large{\textsf{{\color{#ff4fd8}W}{\color{#ff4fd8}h}{\color{#ff4fd8}a}{\color{#ff4fd8}t}~{\color{#ff4fd8}m}{\color{#a020f0}a}{\color{#a020f0}k}{\color{#a020f0}e}{\color{#a020f0}s}~{\color{#a020f0}m}{\color{#3d5afe}u}{\color{#3d5afe}s}{\color{#3d5afe}i}{\color{#3d5afe}c}~{\color{#3d5afe}f}{\color{#00b8d9}e}{\color{#00b8d9}e}{\color{#00b8d9}l}~{\color{#00b8d9}L}{\color{#00b8d9}I}{\color{#1de9b6}M}{\color{#1de9b6}I}{\color{#1de9b6}N}{\color{#1de9b6}A}{\color{#1de9b6}L}{\color{#1de9b6}?}}}$ 🍬
+### 🍬 $\textcolor{#ff4fd8}{\textsf{What}}$ $\textcolor{#a020f0}{\textsf{makes}}$ $\textcolor{#3d5afe}{\textsf{music}}$ $\textcolor{#00b8d9}{\textsf{feel}}$ $\textcolor{#1de9b6}{\textsf{LIMINAL?}}$ 🍬
 
 Liminal = "in-between place": familiar yet empty, like an empty corridor or a town at 4 AM.
 1. **Static harmony**: one chord/drone for a long time. Nothing "happens".
@@ -74,7 +74,7 @@ Liminal = "in-between place": familiar yet empty, like an empty corridor or a to
 
 ---
 
-### 🍬 $\Large{\textsf{{\color{#ff4fd8}K}{\color{#ff4fd8}e}{\color{#ff4fd8}e}{\color{#ff4fd8}p}{\color{#ff4fd8}i}{\color{#ff4fd8}n}{\color{#ff4fd8}g}~{\color{#ff4fd8}i}{\color{#a020f0}t}~{\color{#a020f0}s}{\color{#a020f0}i}{\color{#a020f0}m}{\color{#a020f0}p}{\color{#a020f0}l}{\color{#a020f0}e}~{\color{#3d5afe}(}{\color{#3d5afe}b}{\color{#3d5afe}e}{\color{#3d5afe}g}{\color{#3d5afe}i}{\color{#3d5afe}n}{\color{#3d5afe}n}{\color{#3d5afe}e}{\color{#00b8d9}r}{\color{#00b8d9}-}{\color{#00b8d9}f}{\color{#00b8d9}r}{\color{#00b8d9}i}{\color{#00b8d9}e}{\color{#00b8d9}n}{\color{#00b8d9}d}{\color{#1de9b6}l}{\color{#1de9b6}y}~{\color{#1de9b6}p}{\color{#1de9b6}l}{\color{#1de9b6}a}{\color{#1de9b6}n}{\color{#1de9b6})}}}$ 🍬
+### 🍬 $\textcolor{#ff4fd8}{\textsf{Keeping}}$ $\textcolor{#a020f0}{\textsf{it}}$ $\textcolor{#3d5afe}{\textsf{simple}}$ $\textcolor{#00b8d9}{\textsf{(beginner-friendly}}$ $\textcolor{#1de9b6}{\textsf{plan)}}$ 🍬
 
 **Scope: ONE loopable track, ~2–3 minutes, MAX 6–7 elements.**
 
@@ -97,7 +97,7 @@ Rules:
 
 ---
 
-### 🍬 $\Large{\textsf{{\color{#ff4fd8}T}{\color{#ff4fd8}u}{\color{#ff4fd8}r}{\color{#ff4fd8}n}{\color{#ff4fd8}i}{\color{#ff4fd8}n}{\color{#ff4fd8}g}~{\color{#ff4fd8}c}{\color{#ff4fd8}h}{\color{#a020f0}a}{\color{#a020f0}i}{\color{#a020f0}n}{\color{#a020f0}/}{\color{#a020f0}s}{\color{#a020f0}w}{\color{#a020f0}o}{\color{#a020f0}r}{\color{#a020f0}d}{\color{#3d5afe}/}{\color{#3d5afe}f}{\color{#3d5afe}o}{\color{#3d5afe}o}{\color{#3d5afe}t}{\color{#3d5afe}s}{\color{#3d5afe}t}{\color{#3d5afe}e}{\color{#3d5afe}p}~{\color{#00b8d9}s}{\color{#00b8d9}o}{\color{#00b8d9}u}{\color{#00b8d9}n}{\color{#00b8d9}d}{\color{#00b8d9}s}~{\color{#00b8d9}i}{\color{#1de9b6}n}{\color{#1de9b6}t}{\color{#1de9b6}o}~{\color{#1de9b6}m}{\color{#1de9b6}u}{\color{#1de9b6}s}{\color{#1de9b6}i}{\color{#1de9b6}c}}}$ 🍬
+### 🍬 $\textcolor{#ff4fd8}{\textsf{Turning}}$ $\textcolor{#a020f0}{\textsf{chain/sword/footstep}}$ $\textcolor{#3d5afe}{\textsf{sounds}}$ $\textcolor{#00b8d9}{\textsf{into}}$ $\textcolor{#1de9b6}{\textsf{music}}$ 🍬
 
 Idea: **treat sounds as instruments**, not as effects.
 
@@ -115,7 +115,7 @@ Idea: **treat sounds as instruments**, not as effects.
 ---
 
 
-### 🍬 $\Large{\textsf{{\color{#ff4fd8}🎯}~{\color{#ff4fd8}E}{\color{#ff4fd8}X}{\color{#ff4fd8}E}{\color{#a020f0}R}{\color{#a020f0}C}{\color{#a020f0}I}{\color{#a020f0}S}{\color{#3d5afe}E}~{\color{#3d5afe}(}{\color{#3d5afe}S}{\color{#00b8d9}t}{\color{#00b8d9}u}{\color{#00b8d9}d}{\color{#00b8d9}y}~{\color{#1de9b6}0}{\color{#1de9b6}1}{\color{#1de9b6})}}}$ 🍬
+### 🍬 $\textcolor{#ff4fd8}{\textsf{🎯}}$ $\textcolor{#a020f0}{\textsf{EXERCISE}}$ $\textcolor{#3d5afe}{\textsf{(Study}}$ $\textcolor{#00b8d9}{\textsf{01)}}$ 🍬
 
 Do it on paper (or in a text file). Answers are at the end, no peeking! ;)
 

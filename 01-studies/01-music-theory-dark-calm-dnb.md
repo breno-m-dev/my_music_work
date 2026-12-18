@@ -1,6 +1,6 @@
-# ✨ $\Huge{\textsf{{\color{#ff2e93}S}{\color{#ff2e93}T}{\color{#ff2e93}U}{\color{#ff8a00}D}{\color{#ff8a00}Y}~{\color{#f5b700}0}{\color{#2ecc40}1}{\color{#2ecc40}:}~{\color{#00b8d9}S}{\color{#00b8d9}C}{\color{#3d5afe}A}{\color{#3d5afe}L}{\color{#a020f0}E}{\color{#a020f0}S}}}$ ✨
+# ✨ $\textcolor{#ff2e93}{\textsf{STUDY}}$ $\textcolor{#ff8a00}{\textsf{01:}}$ $\textcolor{#f5b700}{\textsf{SCALES}}$ ✨
 
-$\large{\textsf{{\color{#ff2e93}D}{\color{#ff8a00}a}{\color{#f5b700}r}{\color{#2ecc40}k}{\color{#00b8d9},}~{\color{#3d5afe}c}{\color{#a020f0}a}{\color{#ff2e93}l}{\color{#ff8a00}m}{\color{#f5b700},}~{\color{#2ecc40}w}{\color{#00b8d9}h}{\color{#3d5afe}i}{\color{#a020f0}m}{\color{#ff2e93}s}{\color{#ff8a00}i}{\color{#f5b700}c}{\color{#2ecc40}a}{\color{#00b8d9}l}{\color{#3d5afe}:}~{\color{#a020f0}t}{\color{#ff2e93}h}{\color{#ff8a00}e}~{\color{#f5b700}s}{\color{#2ecc40}c}{\color{#00b8d9}a}{\color{#3d5afe}l}{\color{#a020f0}e}~{\color{#ff2e93}t}{\color{#ff8a00}o}{\color{#f5b700}o}{\color{#2ecc40}l}{\color{#00b8d9}b}{\color{#3d5afe}o}{\color{#a020f0}x}~{\color{#ff2e93}f}{\color{#ff8a00}o}{\color{#f5b700}r}~{\color{#2ecc40}o}{\color{#00b8d9}u}{\color{#3d5afe}r}~{\color{#a020f0}M}{\color{#ff2e93}M}{\color{#ff8a00}O}~{\color{#f5b700}t}{\color{#2ecc40}r}{\color{#00b8d9}a}{\color{#3d5afe}c}{\color{#a020f0}k}}}$
+$\textcolor{#ff2e93}{\textsf{Dark,}}$ $\textcolor{#ff8a00}{\textsf{calm,}}$ $\textcolor{#f5b700}{\textsf{whimsical:}}$ $\textcolor{#2ecc40}{\textsf{the}}$ $\textcolor{#00b8d9}{\textsf{scale}}$ $\textcolor{#3d5afe}{\textsf{toolbox}}$ $\textcolor{#a020f0}{\textsf{for}}$ $\textcolor{#ff2e93}{\textsf{our}}$ $\textcolor{#ff8a00}{\textsf{MMO}}$ $\textcolor{#f5b700}{\textsf{track}}$
 
 `2026-12-18` · REAPER v7.86 · Windows 10 · project: old-school medieval fantasy MMO background music (dark fantasy, melancholic, calm).
 
@@ -9,48 +9,48 @@ $\large{\textsf{{\color{#ff2e93}D}{\color{#ff8a00}a}{\color{#f5b700}r}{\color{#2
 
 ---
 
-## 🧃 $\LARGE{\textsf{{\color{#ff4fd8}W}{\color{#ff4fd8}o}{\color{#ff4fd8}r}{\color{#ff4fd8}d}{\color{#ff4fd8}s}~{\color{#a020f0}w}{\color{#a020f0}e}~{\color{#a020f0}n}{\color{#a020f0}e}{\color{#a020f0}e}{\color{#3d5afe}d}~{\color{#3d5afe}(}{\color{#3d5afe}t}{\color{#3d5afe}i}{\color{#3d5afe}n}{\color{#00b8d9}y}~{\color{#00b8d9}g}{\color{#00b8d9}l}{\color{#00b8d9}o}{\color{#00b8d9}s}{\color{#1de9b6}s}{\color{#1de9b6}a}{\color{#1de9b6}r}{\color{#1de9b6}y}{\color{#1de9b6})}}}$ 🧃
+## 🧃 $\textcolor{#ff4fd8}{\textsf{Words}}$ $\textcolor{#a020f0}{\textsf{we}}$ $\textcolor{#3d5afe}{\textsf{need}}$ $\textcolor{#00b8d9}{\textsf{(tiny}}$ $\textcolor{#1de9b6}{\textsf{glossary)}}$ 🧃
 
-- $\textsf{\color{#ff2e93}\textbf{Semitone~(half~step)}}$ = the smallest step: one fret on the uke, one key to the very next on a piano (black or white). $\textsf{\color{#ff8a00}\textbf{Tone~(whole~step)}}$ = 2 semitones = 2 frets.
-- $\textsf{\color{#f5b700}\textbf{Scale}}$ = a set of notes chosen as a palette. $\textsf{\color{#2ecc40}\textbf{Root}}$ = the "home" note (for us: **A**).
-- $\textsf{\color{#00b8d9}\textbf{Degree}}$ = the number of a note inside the scale (1 = root, 2, 3...). A `b` in front (b3) = one semitone lower than in the major scale.
-- $\textsf{\color{#3d5afe}\textbf{Mode}}$ = the same notes as another scale but with a different home note. Different home = different mood.
-- $\textsf{\color{#a020f0}\textbf{Interval}}$: minor 2nd = 1 semitone (very tense), tritone = 6 (the devil's interval), perfect 5th = 7 (open, empty), minor 3rd = 3 (sad), major 3rd = 4 (happy).
-
----
-
-## 🌈 $\LARGE{\textsf{{\color{#ff2e93}T}{\color{#ff2e93}h}{\color{#ff2e93}e}~{\color{#ff2e93}d}{\color{#ff2e93}e}{\color{#ff8a00}g}{\color{#ff8a00}r}{\color{#ff8a00}e}{\color{#ff8a00}e}~{\color{#f5b700}c}{\color{#f5b700}o}{\color{#f5b700}l}{\color{#f5b700}o}{\color{#f5b700}u}{\color{#2ecc40}r}{\color{#2ecc40}s}~{\color{#2ecc40}(}{\color{#2ecc40}u}{\color{#2ecc40}s}{\color{#00b8d9}e}{\color{#00b8d9}d}~{\color{#00b8d9}e}{\color{#00b8d9}v}{\color{#3d5afe}e}{\color{#3d5afe}r}{\color{#3d5afe}y}{\color{#3d5afe}w}{\color{#3d5afe}h}{\color{#a020f0}e}{\color{#a020f0}r}{\color{#a020f0}e}{\color{#a020f0}!}{\color{#a020f0})}}}$ 🌈
-
-$\textsf{\color{#ff2e93}\textbf{1~root}}$ $\textsf{\color{#ff8a00}\textbf{2nd}}$ $\textsf{\color{#f5b700}\textbf{3rd}}$ $\textsf{\color{#2ecc40}\textbf{4th}}$ $\textsf{\color{#00b8d9}\textbf{5th}}$ $\textsf{\color{#3d5afe}\textbf{6th}}$ $\textsf{\color{#a020f0}\textbf{7th}}$
-
-Same colour = same job in every scale. Look for the colour that CHANGES between scales: that is what changes the mood.
+- $\textcolor{#ff2e93}{\textsf{Semitone (half step)}}$ = the smallest step: one fret on the uke, one key to the very next on a piano (black or white). $\textcolor{#ff8a00}{\textsf{Tone (whole step)}}$ = 2 semitones = 2 frets.
+- $\textcolor{#f5b700}{\textsf{Scale}}$ = a set of notes chosen as a palette. $\textcolor{#2ecc40}{\textsf{Root}}$ = the "home" note (for us: **A**).
+- $\textcolor{#00b8d9}{\textsf{Degree}}$ = the number of a note inside the scale (1 = root, 2, 3...). A `b` in front (b3) = one semitone lower than in the major scale.
+- $\textcolor{#3d5afe}{\textsf{Mode}}$ = the same notes as another scale but with a different home note. Different home = different mood.
+- $\textcolor{#a020f0}{\textsf{Interval}}$: minor 2nd = 1 semitone (very tense), tritone = 6 (the devil's interval), perfect 5th = 7 (open, empty), minor 3rd = 3 (sad), major 3rd = 4 (happy).
 
 ---
 
-## 📋 $\LARGE{\textsf{{\color{#ff4fd8}S}{\color{#ff4fd8}c}{\color{#ff4fd8}a}{\color{#ff4fd8}l}{\color{#ff4fd8}e}~{\color{#a020f0}s}{\color{#a020f0}u}{\color{#a020f0}m}{\color{#a020f0}m}{\color{#a020f0}a}{\color{#a020f0}r}{\color{#3d5afe}y}~{\color{#3d5afe}t}{\color{#3d5afe}a}{\color{#3d5afe}b}{\color{#00b8d9}l}{\color{#00b8d9}e}~{\color{#00b8d9}(}{\color{#00b8d9}r}{\color{#00b8d9}o}{\color{#1de9b6}o}{\color{#1de9b6}t}~{\color{#1de9b6}A}{\color{#1de9b6})}}}$ 📋
+## 🌈 $\textcolor{#ff2e93}{\textsf{Note}}$ $\textcolor{#ff8a00}{\textsf{colours}}$ $\textcolor{#f5b700}{\textsf{(used}}$ $\textcolor{#2ecc40}{\textsf{everywhere!)}}$ 🌈
+
+$\textcolor{#ff2e93}{\textsf{A = home note (root)}}$  $\textcolor{#ff8a00}{\textsf{orange = note that is ALSO in the A major scale}}$  $\textcolor{#2f6bff}{\textsf{blue = lowered note (minor-flavour vs A major)}}$  $\textcolor{#2ecc40}{\textsf{green = raised note (\#4, Lydian only)}}$
+
+Compared with the **A major scale** (A B C# D E F# G#): orange notes are the same as in major (bright), blue notes are lowered (minor, darker), the root is always pink. Count the blue notes: more blue = darker mood!
+
+---
+
+## 📋 $\textcolor{#ff4fd8}{\textsf{Scale}}$ $\textcolor{#a020f0}{\textsf{summary}}$ $\textcolor{#3d5afe}{\textsf{table}}$ $\textcolor{#00b8d9}{\textsf{(root}}$ $\textcolor{#1de9b6}{\textsf{A)}}$ 📋
 
 | Scale | Pattern (W = whole, H = half) | Notes in A | Mood |
 |---|---|---|---|
-| $\textsf{\color{#a020f0}\textbf{Natural~Minor~(Aeolian)}}$ | W H W W H W W | $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{B}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F}}$ $\textsf{\color{#a020f0}\textbf{G}}$ | sad, melancholic, the safe dark |
-| $\textsf{\color{#00b8d9}\textbf{Dorian}}$ | W H W W W H W | $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{B}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F\#}}$ $\textsf{\color{#a020f0}\textbf{G}}$ | minor but warm and calm, a little hope |
-| $\textsf{\color{#ff1744}\textbf{Phrygian}}$ | H W W W H W W | $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{Bb}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F}}$ $\textsf{\color{#a020f0}\textbf{G}}$ | dark, ancient, menacing (use a little!) |
-| $\textsf{\color{#2ecc40}\textbf{Minor~Pentatonic}}$ | m3 W W m3 W | $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#a020f0}\textbf{G}}$ | simple, safe, hard to sound wrong |
-| $\textsf{\color{#ff4fd8}\textbf{Harmonic~Minor}}$ | W H W W H (W+H) H | $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{B}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F}}$ $\textsf{\color{#a020f0}\textbf{G\#}}$ | tense, dramatic, dark-castle |
-| $\textsf{\color{#1de9b6}\textbf{Lydian}}$ | W W W H W W H | $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{B}}$ $\textsf{\color{#f5b700}\textbf{C\#}}$ $\textsf{\color{#2ecc40}\textbf{D\#}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F\#}}$ $\textsf{\color{#a020f0}\textbf{G\#}}$ | floating, dreamy, liminal (major-ish, use rarely) |
+| $\textcolor{#a020f0}{\textsf{Natural Minor (Aeolian)}}$ | W H W W H W W | $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#ff8a00}{\textsf{B}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#2f6bff}{\textsf{F}}$ $\textcolor{#2f6bff}{\textsf{G}}$ | sad, melancholic, the safe dark |
+| $\textcolor{#00b8d9}{\textsf{Dorian}}$ | W H W W W H W | $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#ff8a00}{\textsf{B}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#ff8a00}{\textsf{F\#}}$ $\textcolor{#2f6bff}{\textsf{G}}$ | minor but warm and calm, a little hope |
+| $\textcolor{#ff1744}{\textsf{Phrygian}}$ | H W W W H W W | $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#2f6bff}{\textsf{Bb}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#2f6bff}{\textsf{F}}$ $\textcolor{#2f6bff}{\textsf{G}}$ | dark, ancient, menacing (use a little!) |
+| $\textcolor{#2ecc40}{\textsf{Minor Pentatonic}}$ | m3 W W m3 W | $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#2f6bff}{\textsf{G}}$ | simple, safe, hard to sound wrong |
+| $\textcolor{#ff4fd8}{\textsf{Harmonic Minor}}$ | W H W W H (W+H) H | $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#ff8a00}{\textsf{B}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#2f6bff}{\textsf{F}}$ $\textcolor{#ff8a00}{\textsf{G\#}}$ | tense, dramatic, dark-castle |
+| $\textcolor{#1de9b6}{\textsf{Lydian}}$ | W W W H W W H | $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#ff8a00}{\textsf{B}}$ $\textcolor{#ff8a00}{\textsf{C\#}}$ $\textcolor{#2ecc40}{\textsf{D\#}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#ff8a00}{\textsf{F\#}}$ $\textcolor{#ff8a00}{\textsf{G\#}}$ | floating, dreamy, liminal (major-ish, use rarely) |
 
 *(m3 = minor third = 3 semitones. Major scale for comparison: W W H W W W H = A B C# D E F# G#, bright and happy: NOT our mood.)*
 
 ---
 
-## 🔮 $\LARGE{\textsf{{\color{#ff4fd8}T}{\color{#ff4fd8}h}{\color{#ff4fd8}e}~{\color{#ff4fd8}s}{\color{#a020f0}c}{\color{#a020f0}a}{\color{#a020f0}l}{\color{#a020f0}e}{\color{#3d5afe}s}{\color{#3d5afe},}~{\color{#3d5afe}o}{\color{#3d5afe}n}{\color{#00b8d9}e}~{\color{#00b8d9}b}{\color{#00b8d9}y}~{\color{#1de9b6}o}{\color{#1de9b6}n}{\color{#1de9b6}e}}}$ 🔮
+## 🔮 $\textcolor{#ff4fd8}{\textsf{The}}$ $\textcolor{#a020f0}{\textsf{scales,}}$ $\textcolor{#3d5afe}{\textsf{one}}$ $\textcolor{#00b8d9}{\textsf{by}}$ $\textcolor{#1de9b6}{\textsf{one}}$ 🔮
 
 <a id="scale-natural-minor"></a>
-### 🌙 $\Large{\textsf{{\color{#a020f0}N}{\color{#a020f0}a}{\color{#a020f0}t}{\color{#a020f0}u}{\color{#a020f0}r}{\color{#a020f0}a}{\color{#a020f0}l}~{\color{#a020f0}M}{\color{#a020f0}i}{\color{#a020f0}n}{\color{#a020f0}o}{\color{#a020f0}r}~{\color{#a020f0}(}{\color{#a020f0}A}{\color{#3d5afe}e}{\color{#3d5afe}o}{\color{#3d5afe}l}{\color{#3d5afe}i}{\color{#3d5afe}a}{\color{#3d5afe}n}{\color{#3d5afe})}}}$ 🌙
+### 🌙 $\textcolor{#a020f0}{\textsf{Natural}}$ $\textcolor{#a020f0}{\textsf{Minor}}$ $\textcolor{#3d5afe}{\textsf{(Aeolian)}}$ 🌙
 
-$\textsf{\color{#a020f0}\textbf{Notes~(A):}}$ $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{B}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F}}$ $\textsf{\color{#a020f0}\textbf{G}}$
-$\textsf{\color{#a020f0}\textbf{Degrees:}}$ `1 2 b3 4 5 b6 b7`
-$\textsf{\color{#a020f0}\textbf{Mood:}}$ sad, melancholic, the safe dark
-$\textsf{\color{#a020f0}\textbf{Same~notes~as:}}$ C major
+$\textcolor{#a020f0}{\textsf{Notes (A):}}$ $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#ff8a00}{\textsf{B}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#2f6bff}{\textsf{F}}$ $\textcolor{#2f6bff}{\textsf{G}}$
+$\textcolor{#a020f0}{\textsf{Degrees:}}$ `1 2 b3 4 5 b6 b7`
+$\textcolor{#a020f0}{\textsf{Mood:}}$ sad, melancholic, the safe dark
+$\textcolor{#a020f0}{\textsf{Same notes as:}}$ C major
 
 - Your **home base**. Melancholic but not aggressive. Every note is white keys on the piano (A B C D E F G).
 - Use it for pads, bass lines and the main chords (Am7, Fmaj7, Dm7).
@@ -58,13 +58,13 @@ $\textsf{\color{#a020f0}\textbf{Same~notes~as:}}$ C major
 [🎸 See it on the ukulele](02-ukulele-scales-and-chords.md#uke-natural-minor)
 
 <a id="scale-dorian"></a>
-### 🌊 $\Large{\textsf{{\color{#00b8d9}D}{\color{#00b8d9}o}{\color{#a020f0}r}{\color{#a020f0}i}{\color{#3d5afe}a}{\color{#3d5afe}n}}}$ 🌊
+### 🌊 $\textcolor{#00b8d9}{\textsf{Dorian}}$ 🌊
 
-$\textsf{\color{#00b8d9}\textbf{Notes~(A):}}$ $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{B}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F\#}}$ $\textsf{\color{#a020f0}\textbf{G}}$
-$\textsf{\color{#00b8d9}\textbf{Degrees:}}$ `1 2 b3 4 5 6 b7`
-$\textsf{\color{#00b8d9}\textbf{Mood:}}$ minor but warm and calm, a little hope
-$\textsf{\color{#00b8d9}\textbf{Same~notes~as:}}$ G major
-$\textsf{\color{#ff1744}\textbf{Special~note(s)~vs~natural~minor:}}$ **F#**
+$\textcolor{#00b8d9}{\textsf{Notes (A):}}$ $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#ff8a00}{\textsf{B}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#ff8a00}{\textsf{F\#}}$ $\textcolor{#2f6bff}{\textsf{G}}$
+$\textcolor{#00b8d9}{\textsf{Degrees:}}$ `1 2 b3 4 5 6 b7`
+$\textcolor{#00b8d9}{\textsf{Mood:}}$ minor but warm and calm, a little hope
+$\textcolor{#00b8d9}{\textsf{Same notes as:}}$ G major
+$\textcolor{#ff1744}{\textsf{Special note(s) vs natural minor:}}$ **F#**
 
 - Take A natural minor and **raise the 6th: F becomes F#**. Still minor, but the F# gives a warm, calm, slightly hopeful light.
 - Jungle / drum & bass / Bukem-style jazzy chords live here a lot. Try it for the 'peaceful' side of the track (chord: D7 or Dmaj/D major instead of Dm).
@@ -72,13 +72,13 @@ $\textsf{\color{#ff1744}\textbf{Special~note(s)~vs~natural~minor:}}$ **F#**
 [🎸 See it on the ukulele](02-ukulele-scales-and-chords.md#uke-dorian)
 
 <a id="scale-phrygian"></a>
-### 🗡️ $\Large{\textsf{{\color{#ff1744}P}{\color{#ff1744}h}{\color{#ff1744}r}{\color{#a020f0}y}{\color{#a020f0}g}{\color{#a020f0}i}{\color{#3d5afe}a}{\color{#3d5afe}n}}}$ 🗡️
+### 🗡️ $\textcolor{#ff1744}{\textsf{Phrygian}}$ 🗡️
 
-$\textsf{\color{#ff1744}\textbf{Notes~(A):}}$ $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{Bb}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F}}$ $\textsf{\color{#a020f0}\textbf{G}}$
-$\textsf{\color{#ff1744}\textbf{Degrees:}}$ `1 b2 b3 4 5 b6 b7`
-$\textsf{\color{#ff1744}\textbf{Mood:}}$ dark, ancient, menacing (use a little!)
-$\textsf{\color{#ff1744}\textbf{Same~notes~as:}}$ F major
-$\textsf{\color{#ff1744}\textbf{Special~note(s)~vs~natural~minor:}}$ **Bb**
+$\textcolor{#ff1744}{\textsf{Notes (A):}}$ $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#2f6bff}{\textsf{Bb}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#2f6bff}{\textsf{F}}$ $\textcolor{#2f6bff}{\textsf{G}}$
+$\textcolor{#ff1744}{\textsf{Degrees:}}$ `1 b2 b3 4 5 b6 b7`
+$\textcolor{#ff1744}{\textsf{Mood:}}$ dark, ancient, menacing (use a little!)
+$\textcolor{#ff1744}{\textsf{Same notes as:}}$ F major
+$\textcolor{#ff1744}{\textsf{Special note(s) vs natural minor:}}$ **Bb**
 
 - Take A natural minor and **lower the 2nd: B becomes Bb**. That one semitone right above home note feels like danger sneaking up.
 - Use it as spice: a single Bb note, or a Bbmaj7 chord now and then. Too much = scary instead of calm.
@@ -86,12 +86,12 @@ $\textsf{\color{#ff1744}\textbf{Special~note(s)~vs~natural~minor:}}$ **Bb**
 [🎸 See it on the ukulele](02-ukulele-scales-and-chords.md#uke-phrygian)
 
 <a id="scale-minor-pentatonic"></a>
-### 🍀 $\Large{\textsf{{\color{#2ecc40}M}{\color{#2ecc40}i}{\color{#2ecc40}n}{\color{#2ecc40}o}{\color{#2ecc40}r}~{\color{#a020f0}P}{\color{#a020f0}e}{\color{#a020f0}n}{\color{#a020f0}t}{\color{#a020f0}a}{\color{#3d5afe}t}{\color{#3d5afe}o}{\color{#3d5afe}n}{\color{#3d5afe}i}{\color{#3d5afe}c}}}$ 🍀
+### 🍀 $\textcolor{#2ecc40}{\textsf{Minor}}$ $\textcolor{#a020f0}{\textsf{Pentatonic}}$ 🍀
 
-$\textsf{\color{#2ecc40}\textbf{Notes~(A):}}$ $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#a020f0}\textbf{G}}$
-$\textsf{\color{#2ecc40}\textbf{Degrees:}}$ `1 b3 4 5 b7`
-$\textsf{\color{#2ecc40}\textbf{Mood:}}$ simple, safe, hard to sound wrong
-$\textsf{\color{#2ecc40}\textbf{Same~notes~as:}}$ A natural minor minus 2 notes (B and F)
+$\textcolor{#2ecc40}{\textsf{Notes (A):}}$ $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#2f6bff}{\textsf{G}}$
+$\textcolor{#2ecc40}{\textsf{Degrees:}}$ `1 b3 4 5 b7`
+$\textcolor{#2ecc40}{\textsf{Mood:}}$ simple, safe, hard to sound wrong
+$\textcolor{#2ecc40}{\textsf{Same notes as:}}$ A natural minor minus 2 notes (B and F)
 
 - Only 5 notes (A C D E G): we removed B and F, the 'tense' notes. Almost impossible to hit a wrong note over Am.
 - Perfect first scale for a beginner to make **melodies**: few notes, repeated, very sparse = liminal.
@@ -99,13 +99,13 @@ $\textsf{\color{#2ecc40}\textbf{Same~notes~as:}}$ A natural minor minus 2 notes 
 [🎸 See it on the ukulele](02-ukulele-scales-and-chords.md#uke-minor-pentatonic)
 
 <a id="scale-harmonic-minor"></a>
-### 🦇 $\Large{\textsf{{\color{#ff4fd8}H}{\color{#ff4fd8}a}{\color{#ff4fd8}r}{\color{#ff4fd8}m}{\color{#ff4fd8}o}{\color{#a020f0}n}{\color{#a020f0}i}{\color{#a020f0}c}~{\color{#a020f0}M}{\color{#3d5afe}i}{\color{#3d5afe}n}{\color{#3d5afe}o}{\color{#3d5afe}r}}}$ 🦇
+### 🦇 $\textcolor{#ff4fd8}{\textsf{Harmonic}}$ $\textcolor{#a020f0}{\textsf{Minor}}$ 🦇
 
-$\textsf{\color{#ff4fd8}\textbf{Notes~(A):}}$ $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{B}}$ $\textsf{\color{#f5b700}\textbf{C}}$ $\textsf{\color{#2ecc40}\textbf{D}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F}}$ $\textsf{\color{#a020f0}\textbf{G\#}}$
-$\textsf{\color{#ff4fd8}\textbf{Degrees:}}$ `1 2 b3 4 5 b6 7`
-$\textsf{\color{#ff4fd8}\textbf{Mood:}}$ tense, dramatic, dark-castle
-$\textsf{\color{#ff4fd8}\textbf{Same~notes~as:}}$ none (its own scale)
-$\textsf{\color{#ff1744}\textbf{Special~note(s)~vs~natural~minor:}}$ **G#**
+$\textcolor{#ff4fd8}{\textsf{Notes (A):}}$ $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#ff8a00}{\textsf{B}}$ $\textcolor{#2f6bff}{\textsf{C}}$ $\textcolor{#ff8a00}{\textsf{D}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#2f6bff}{\textsf{F}}$ $\textcolor{#ff8a00}{\textsf{G\#}}$
+$\textcolor{#ff4fd8}{\textsf{Degrees:}}$ `1 2 b3 4 5 b6 7`
+$\textcolor{#ff4fd8}{\textsf{Mood:}}$ tense, dramatic, dark-castle
+$\textcolor{#ff4fd8}{\textsf{Same notes as:}}$ none (its own scale)
+$\textcolor{#ff1744}{\textsf{Special note(s) vs natural minor:}}$ **G#**
 
 - Natural minor but with the **7th raised: G becomes G#**. This creates a strong pull up to A and a dramatic gap (F to G# = 3 semitones).
 - Dark-castle flavour. Maybe one phrase in the whole track, if at all. Also gives the E major chord (E G# B).
@@ -113,13 +113,13 @@ $\textsf{\color{#ff1744}\textbf{Special~note(s)~vs~natural~minor:}}$ **G#**
 [🎸 See it on the ukulele](02-ukulele-scales-and-chords.md#uke-harmonic-minor)
 
 <a id="scale-lydian"></a>
-### ☁️ $\Large{\textsf{{\color{#1de9b6}L}{\color{#1de9b6}y}{\color{#a020f0}d}{\color{#a020f0}i}{\color{#3d5afe}a}{\color{#3d5afe}n}}}$ ☁️
+### ☁️ $\textcolor{#1de9b6}{\textsf{Lydian}}$ ☁️
 
-$\textsf{\color{#1de9b6}\textbf{Notes~(A):}}$ $\textsf{\color{#ff2e93}\textbf{A}}$ $\textsf{\color{#ff8a00}\textbf{B}}$ $\textsf{\color{#f5b700}\textbf{C\#}}$ $\textsf{\color{#2ecc40}\textbf{D\#}}$ $\textsf{\color{#00b8d9}\textbf{E}}$ $\textsf{\color{#3d5afe}\textbf{F\#}}$ $\textsf{\color{#a020f0}\textbf{G\#}}$
-$\textsf{\color{#1de9b6}\textbf{Degrees:}}$ `1 2 3 #4 5 6 7`
-$\textsf{\color{#1de9b6}\textbf{Mood:}}$ floating, dreamy, liminal (major-ish, use rarely)
-$\textsf{\color{#1de9b6}\textbf{Same~notes~as:}}$ E major
-$\textsf{\color{#ff1744}\textbf{Special~note(s)~vs~natural~minor:}}$ **C#, D#, F#, G#**
+$\textcolor{#1de9b6}{\textsf{Notes (A):}}$ $\textcolor{#ff2e93}{\textsf{A}}$ $\textcolor{#ff8a00}{\textsf{B}}$ $\textcolor{#ff8a00}{\textsf{C\#}}$ $\textcolor{#2ecc40}{\textsf{D\#}}$ $\textcolor{#ff8a00}{\textsf{E}}$ $\textcolor{#ff8a00}{\textsf{F\#}}$ $\textcolor{#ff8a00}{\textsf{G\#}}$
+$\textcolor{#1de9b6}{\textsf{Degrees:}}$ `1 2 3 #4 5 6 7`
+$\textcolor{#1de9b6}{\textsf{Mood:}}$ floating, dreamy, liminal (major-ish, use rarely)
+$\textcolor{#1de9b6}{\textsf{Same notes as:}}$ E major
+$\textcolor{#ff1744}{\textsf{Special note(s) vs natural minor:}}$ **C#, D#, F#, G#**
 
 - Not minor! Lydian is major with a **raised 4th (D becomes D#)**. Sounds floating, dreamy, unreal.
 - For *liminal* moments only: a single D# over a drone can feel like a floating 'in between' place. Advanced seasoning, not needed now.
@@ -128,33 +128,33 @@ $\textsf{\color{#ff1744}\textbf{Special~note(s)~vs~natural~minor:}}$ **C#, D#, F
 
 ---
 
-## 🎛️ $\LARGE{\textsf{{\color{#ff2e93}O}{\color{#ff2e93}n}{\color{#ff2e93}e}{\color{#ff8a00}-}{\color{#ff8a00}n}{\color{#ff8a00}o}{\color{#f5b700}t}{\color{#f5b700}e}~{\color{#2ecc40}m}{\color{#2ecc40}o}{\color{#2ecc40}o}{\color{#00b8d9}d}~{\color{#00b8d9}s}{\color{#3d5afe}w}{\color{#3d5afe}i}{\color{#3d5afe}t}{\color{#a020f0}c}{\color{#a020f0}h}}}$ 🎛️
+## 🎛️ $\textcolor{#ff2e93}{\textsf{One-note}}$ $\textcolor{#ff8a00}{\textsf{mood}}$ $\textcolor{#f5b700}{\textsf{switch}}$ 🎛️
 
 | Start | Change | Result |
 |---|---|---|
-| $\textsf{\color{#a020f0}\textbf{A~natural~minor}}$ | F becomes **F#** | $\textsf{\color{#00b8d9}\textbf{Dorian}}$: warmer, calmer |
-| $\textsf{\color{#a020f0}\textbf{A~natural~minor}}$ | B becomes **Bb** | $\textsf{\color{#ff1744}\textbf{Phrygian}}$: darker, menacing |
-| $\textsf{\color{#a020f0}\textbf{A~natural~minor}}$ | G becomes **G#** | $\textsf{\color{#ff4fd8}\textbf{Harmonic~minor}}$: tense, dramatic |
-| $\textsf{\color{#a020f0}\textbf{A~natural~minor}}$ | remove B and F | $\textsf{\color{#2ecc40}\textbf{Minor~pentatonic}}$: simple, safe |
+| $\textcolor{#a020f0}{\textsf{A natural minor}}$ | F becomes **F#** | $\textcolor{#00b8d9}{\textsf{Dorian}}$: warmer, calmer |
+| $\textcolor{#a020f0}{\textsf{A natural minor}}$ | B becomes **Bb** | $\textcolor{#ff1744}{\textsf{Phrygian}}$: darker, menacing |
+| $\textcolor{#a020f0}{\textsf{A natural minor}}$ | G becomes **G#** | $\textcolor{#ff4fd8}{\textsf{Harmonic minor}}$: tense, dramatic |
+| $\textcolor{#a020f0}{\textsf{A natural minor}}$ | remove B and F | $\textcolor{#2ecc40}{\textsf{Minor pentatonic}}$: simple, safe |
 
 **Parent-scale trick:** A Dorian = G major notes, A Phrygian = F major notes, A natural minor = C major notes, A Lydian = E major notes. Same notes, new home.
 
 ---
 
-## 🏰 $\LARGE{\textsf{{\color{#ff4fd8}W}{\color{#ff4fd8}h}{\color{#ff4fd8}i}{\color{#ff4fd8}c}{\color{#ff4fd8}h}~{\color{#a020f0}s}{\color{#a020f0}c}{\color{#a020f0}a}{\color{#a020f0}l}{\color{#a020f0}e}~{\color{#3d5afe}f}{\color{#3d5afe}o}{\color{#3d5afe}r}~{\color{#00b8d9}O}{\color{#00b8d9}U}{\color{#00b8d9}R}~{\color{#00b8d9}t}{\color{#1de9b6}r}{\color{#1de9b6}a}{\color{#1de9b6}c}{\color{#1de9b6}k}{\color{#1de9b6}?}}}$ 🏰
+## 🏰 $\textcolor{#ff4fd8}{\textsf{Which}}$ $\textcolor{#a020f0}{\textsf{scale}}$ $\textcolor{#3d5afe}{\textsf{for}}$ $\textcolor{#00b8d9}{\textsf{OUR}}$ $\textcolor{#1de9b6}{\textsf{track?}}$ 🏰
 
-1. $\textsf{\color{#a020f0}\textbf{Home:~A~natural~minor}}$: pads, bass, most chords.
-2. $\textsf{\color{#00b8d9}\textbf{Dorian~(F\#)}}$: for calm / hopeful sections.
-3. $\textsf{\color{#ff1744}\textbf{Phrygian~(Bb)}}$: tiny dashes of danger.
-4. $\textsf{\color{#2ecc40}\textbf{Minor~pentatonic}}$: melodies and distant sound-FX that must sit in key (chain, creak, footstep tuned to A / C / D / E / G).
-5. $\textsf{\color{#1de9b6}\textbf{Lydian}}$ and $\textsf{\color{#ff4fd8}\textbf{harmonic~minor}}$: optional seasoning, later.
+1. $\textcolor{#a020f0}{\textsf{Home: A natural minor}}$: pads, bass, most chords.
+2. $\textcolor{#00b8d9}{\textsf{Dorian (F\#)}}$: for calm / hopeful sections.
+3. $\textcolor{#ff1744}{\textsf{Phrygian (Bb)}}$: tiny dashes of danger.
+4. $\textcolor{#2ecc40}{\textsf{Minor pentatonic}}$: melodies and distant sound-FX that must sit in key (chain, creak, footstep tuned to A / C / D / E / G).
+5. $\textcolor{#1de9b6}{\textsf{Lydian}}$ and $\textcolor{#ff4fd8}{\textsf{harmonic minor}}$: optional seasoning, later.
 
 **Chords that come from these scales** (ukulele fingerings in [the chord section](02-ukulele-scales-and-chords.md#uke-chords)):
 `Am7` `Am(add9)` `Fmaj7` `Dm7` `Gmaj7` (natural minor), `D7` (Dorian), `Bbmaj7` (Phrygian), `E` (harmonic minor).
 
 ---
 
-## 📝 $\LARGE{\textsf{{\color{#ff2e93}C}{\color{#ff2e93}h}{\color{#ff8a00}e}{\color{#ff8a00}a}{\color{#f5b700}t}~{\color{#2ecc40}s}{\color{#00b8d9}h}{\color{#3d5afe}e}{\color{#3d5afe}e}{\color{#a020f0}t}}}$ 📝
+## 📝 $\textcolor{#ff2e93}{\textsf{Cheat}}$ $\textcolor{#ff8a00}{\textsf{sheet}}$ 📝
 
 ```text
 A natural minor : A B  C D E F  G      (home, sad)
@@ -167,7 +167,7 @@ A Lydian        : A B  C# D# E F# G#   (floating)
 
 ---
 
-## 🎯 $\LARGE{\textsf{{\color{#ff2e93}E}{\color{#ff2e93}x}{\color{#ff2e93}e}{\color{#ff2e93}r}{\color{#ff2e93}c}{\color{#ff2e93}i}{\color{#ff2e93}s}{\color{#ff8a00}e}~{\color{#ff8a00}(}{\color{#ff8a00}s}{\color{#ff8a00}a}{\color{#ff8a00}v}{\color{#f5b700}e}{\color{#f5b700}d}~{\color{#f5b700}f}{\color{#f5b700}o}{\color{#f5b700}r}~{\color{#2ecc40}t}{\color{#2ecc40}h}{\color{#2ecc40}e}~{\color{#2ecc40}E}{\color{#00b8d9}N}{\color{#00b8d9}D}~{\color{#00b8d9}o}{\color{#00b8d9}f}~{\color{#3d5afe}a}{\color{#3d5afe}l}{\color{#3d5afe}l}~{\color{#3d5afe}t}{\color{#3d5afe}o}{\color{#a020f0}p}{\color{#a020f0}i}{\color{#a020f0}c}{\color{#a020f0}s}{\color{#a020f0}!}{\color{#a020f0})}}}$ 🎯
+## 🎯 $\textcolor{#ff2e93}{\textsf{Exercise}}$ $\textcolor{#ff8a00}{\textsf{(saved}}$ $\textcolor{#f5b700}{\textsf{for}}$ $\textcolor{#2ecc40}{\textsf{the}}$ $\textcolor{#00b8d9}{\textsf{END}}$ $\textcolor{#3d5afe}{\textsf{of}}$ $\textcolor{#a020f0}{\textsf{all}}$ $\textcolor{#ff2e93}{\textsf{topics!)}}$ 🎯
 
 *(You said exercises come after all topics: just leave this here. Answers are hidden below.)*
 
